@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { inventoryApi, orderApi, customerApi, productApi } from '../services/api';
+import { inventoryApi, orderApi, customerApi } from '../services/api';
 import { Package, Users, ShoppingCart, TrendingUp, AlertTriangle } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { orderApi, customerApi, productApi } from '../services/api';
 import toast from 'react-hot-toast';
-import { Plus, Search, Trash2, ShoppingCart, Eye, X, ChevronDown } from 'lucide-react';
+import { Plus, Search, Trash2, ShoppingCart, Eye, X } from 'lucide-react';
 
 const STATUS_OPTIONS = ['pending', 'confirmed', 'shipped', 'delivered', 'cancelled'];
 const STATUS_BADGE = { pending:'amber', confirmed:'blue', shipped:'accent', delivered:'green', cancelled:'red' };

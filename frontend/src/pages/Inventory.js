@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { inventoryApi } from '../services/api';
 import toast from 'react-hot-toast';
-import { Warehouse, RefreshCw, TrendingUp, TrendingDown } from 'lucide-react';
+import { Warehouse, RefreshCw, TrendingUp } from 'lucide-react';
 
 export default function Inventory() {
   const [inventory, setInventory] = useState([]);
